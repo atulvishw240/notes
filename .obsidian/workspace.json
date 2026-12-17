@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "z/Problems.md",
+                "file": "typescript.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Problems"
+              "title": "typescript"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Grokki",
+                "query": "typescri",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -76,11 +76,13 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 221.5
+    "width": 221.5,
+    "collapsed": true
   },
   "right": {
     "id": "2c76b757699bdf3d",
@@ -225,6 +227,7 @@
   },
   "active": "9ea198070d9f2f68",
   "lastOpenFiles": [
+    "z/Problems.md",
     "z/DSA.md",
     "notes.md",
     "z/application layer.md",
@@ -232,7 +235,6 @@
     "z/computer networks and the internet.md",
     "Lecture 2 - Syntax and Semantics - Expressions, Functions.md",
     "Lecture 1 - Intro to OCaml.md",
-    "z/Problems.md",
     "z/Array.md",
     "Chapter - 5 Unions, Literals and Narrowing.md",
     "typescript.md",
