@@ -1,0 +1,1 @@
+- `vitest` is a testing framework for typescript
