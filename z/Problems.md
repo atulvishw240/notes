@@ -21,3 +21,9 @@
 | Doubly Linked List                      | Medium    | [design-browser-history](https://leetcode.com/problems/design-browser-history/description/)                                                                                                  | Use 3 pointers. Head and tail can't be moved because once you move them it changes your list. (a destructive operation). Need a 3rd pointer (current) to keep track of the current tab                                                                                                                                                                                                          |
 | Singly Linked List **AND** Recursion    | Medium    | [reverse-linked-list](https://leetcode.com/problems/reverse-linked-list/)                                                                                                                    | **Idea**: If I have a 3 element list `[3,2,1]` and someone gives me a reverse linked list for `[2,1]` then I can just append my 3 node to the provided reversed list.<br><br>**Mistake:** Don't change the `newHead` because you have to return that as your final answer. You already have a changing pointer `head` to reverse the link.                                                      |
 | Recursion **AND** Possible combinations | Medium    | [climbing-stairs](https://leetcode.com/problems/climbing-stairs/)                                                                                                                            | There are two ways to reach the `nth` step. Either you can take one step from `n-1th` step or you can take 2 steps from `n-2th` step. As there is **OR**. So we will add the two possibilities because these two possibilities represent two disjoint sets. (HHH, TTT example)                                                                                                                  |
+
+## Problems to revisit
+
+- min-stack
+- longest-turbulent-subarray
+
